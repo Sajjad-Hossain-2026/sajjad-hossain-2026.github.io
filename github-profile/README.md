@@ -53,4 +53,4 @@ I'm a front-end web developer from Uttara, Dhaka. I like pages that are clear to
 
 ### 🔗 Connect with me
 
-[Facebook](https://www.facebook.com/sajjad.hossain.506506) · [LinkedIn](https://www.linkedin.com/in/md-sajjad-hossain-06419b426/) · [BDJobs](https://bdjobs.com/)
+[GitHub](https://github.com/Sajjad-Hossain-2026) · [Facebook](https://www.facebook.com/sajjad.hossain.506506) · [LinkedIn](https://www.linkedin.com/in/md-sajjad-hossain-06419b426/) · [BDJobs](https://bdjobs.com/)
