@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajjad Hossain | Front-end Developer</title>
+<meta name="description" content="Portfolio of Sajjad Hossain, front-end developer from Uttara, Dhaka.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root" style="--display: 'Bricolage Grotesque', 'DM Sans', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, monospace; width: 100%; box-sizing: border-box; background: var(--bg); color: var(--ink); font-family: 'DM Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: hidden">
+
+
+
+<div style="background-image: radial-gradient(50% 60% at 0% 30%, color-mix(in srgb, var(--accent) var(--g1), transparent), transparent 70%), radial-gradient(40% 50% at 100% 85%, color-mix(in srgb, var(--glow2c) var(--g2), transparent), transparent 70%)">
+
+<header style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-family: var(--display); font-weight: 800; font-size: 20px; letter-spacing: -0.02em">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: var(--accent); color: var(--onaccent); display: flex; align-items: center; justify-content: center; font-size: 15px; letter-spacing: 0">SH</span>
+<span>Sajjad Hossain</span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 15px; font-weight: 500">
+<a class="navlink" href="#about">About</a>
+<a class="navlink" href="#experience">Experience</a>
+<a class="navlink" href="#projects">Projects</a>
+<a class="navlink" href="#skills">Skills</a>
+<span role="group" aria-label="Color palette" style="display: inline-flex; align-items: center">
+<button type="button" class="swb" data-palette="midnight" aria-label="Midnight palette"><span class="sw sw-midnight"></span></button>
+<button type="button" class="swb" data-palette="cobalt" aria-label="Cobalt palette"><span class="sw sw-cobalt"></span></button>
+<button type="button" class="swb" data-palette="forest" aria-label="Forest palette"><span class="sw sw-forest"></span></button>
+<button type="button" class="swb" data-palette="plum" aria-label="Plum palette"><span class="sw sw-plum"></span></button>
+<button type="button" class="swb" data-palette="ember" aria-label="Ember palette"><span class="sw sw-ember"></span></button>
+</span>
+<button type="button" class="seg" id="themeBtn">Light mode</button>
+<a class="btn" href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; box-sizing: border-box; border-radius: 10px; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600">Contact</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 88px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div class="rise" style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-family: var(--mono); font-size: 13px">
+<span class="dot" style="width: 8px; height: 8px; border-radius: 50%; background: var(--spot)"></span>
+<span>Uttara, Dhaka · <span id="clock"></span> · UTC+6</span>
+</span>
+<span style="display: inline-flex; align-items: center; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-family: var(--mono); font-size: 13px">B.Sc. CSE · Northern University Bangladesh</span>
+</div>
+<h1 class="rise d1" style="margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(56px, 10vw, 120px); line-height: 0.94; letter-spacing: -0.045em">
+<span style="display: block">Sajjad</span>
+<span style="display: block; color: var(--accent)">Hossain<span style="color: var(--spot)">.</span></span>
+</h1>
+<p class="rise d2" style="margin: 0; max-width: 50ch; font-size: 20px; line-height: 1.55; color: var(--muted)"><strong style="color: var(--ink); font-weight: 600">Front-end developer.</strong> I build clean, responsive interfaces in HTML, CSS and JavaScript.</p>
+<div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="#projects" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; box-sizing: border-box; border-radius: 10px; background: var(--accent); color: var(--onaccent); font-weight: 600; text-decoration: none">View my work</a>
+<a class="btn" href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; box-sizing: border-box; border-radius: 10px; border: 1.5px solid var(--ink); color: var(--ink); font-weight: 600; text-decoration: none">Let's talk</a>
+</div>
+<div class="rise d4" style="display: flex; flex-wrap: wrap; gap: 4px 24px; font-family: var(--mono); font-size: 14px">
+<a href="https://github.com/Sajjad-Hossain-2026" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none">GitHub ↗</a>
+<a href="https://www.linkedin.com/in/md-sajjad-hossain-06419b426" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none">LinkedIn ↗</a>
+</div>
+</div>
+
+<div class="rise d2" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
+<div class="lbl">Responsive playground · <span id="frameLabel">full width</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="seg" data-device="phone">Phone</button>
+<button type="button" class="seg" data-device="tablet">Tablet</button>
+<button type="button" class="seg" data-device="desktop">Desktop</button>
+</div>
+</div>
+<div style="background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-sizing: border-box; display: flex; justify-content: center; min-height: 360px; box-shadow: var(--shadow)">
+<div id="frame" aria-hidden="true" style="width: 100%; max-width: 100%; transition: width .35s ease; border: 1.5px solid var(--ink); border-radius: 12px; overflow: hidden; background: var(--bg); align-self: flex-start">
+<div style="height: 28px; box-sizing: border-box; padding: 0 12px; display: flex; align-items: center; gap: 6px; background: var(--surface); border-bottom: 1px solid var(--line)">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--spot)"></span>
+<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span>
+<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span>
+</div>
+<div style="box-sizing: border-box; padding: 14px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px">
+<span style="width: 26px; height: 26px; border-radius: 6px; background: var(--accent)"></span>
+<span style="flex: 1 1 0; min-width: 0"></span>
+<span style="width: 26px; height: 6px; border-radius: 3px; background: var(--line)"></span>
+<span style="width: 26px; height: 6px; border-radius: 3px; background: var(--line)"></span>
+<span style="width: 26px; height: 6px; border-radius: 3px; background: var(--line)"></span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 14%, var(--surface))">
+<span style="width: 70%; height: 14px; border-radius: 4px; background: var(--ink)"></span>
+<span style="width: 45%; height: 8px; border-radius: 4px; background: var(--muted)"></span>
+<span style="width: 84px; height: 22px; border-radius: 5px; background: var(--accent)"></span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="flex: 1 1 130px; min-width: 0; height: 58px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface)"></span>
+<span style="flex: 1 1 130px; min-width: 0; height: 58px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface)"></span>
+<span style="flex: 1 1 130px; min-width: 0; height: 58px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface)"></span>
+</div>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 14px; color: var(--muted)">Switch the width and the layout reflows, the same way I build real pages.</p>
+</div>
+</section>
+
+</div>
+
+<section aria-label="Skills ticker" style="background: var(--tickbg); color: var(--tickink); overflow: hidden">
+<div class="track" style="padding: 18px 0">
+<div style="display: flex; flex-wrap: nowrap; flex-shrink: 0; gap: 40px; padding-right: 40px; font-family: var(--mono); font-size: 15px; white-space: nowrap"><span>HTML5</span><span style="color: var(--spot)">■</span><span>CSS3</span><span style="color: var(--spot)">■</span><span>JavaScript</span><span style="color: var(--spot)">■</span><span>Bootstrap 5</span><span style="color: var(--spot)">■</span><span>Tailwind CSS</span><span style="color: var(--spot)">■</span><span>Git &amp; GitHub</span><span style="color: var(--spot)">■</span><span>Figma</span><span style="color: var(--spot)">■</span><span>Responsive design</span><span style="color: var(--spot)">■</span></div>
+<div aria-hidden="true" style="display: flex; flex-wrap: nowrap; flex-shrink: 0; gap: 40px; padding-right: 40px; font-family: var(--mono); font-size: 15px; white-space: nowrap"><span>HTML5</span><span style="color: var(--spot)">■</span><span>CSS3</span><span style="color: var(--spot)">■</span><span>JavaScript</span><span style="color: var(--spot)">■</span><span>Bootstrap 5</span><span style="color: var(--spot)">■</span><span>Tailwind CSS</span><span style="color: var(--spot)">■</span><span>Git &amp; GitHub</span><span style="color: var(--spot)">■</span><span>Figma</span><span style="color: var(--spot)">■</span><span>Responsive design</span><span style="color: var(--spot)">■</span></div>
+</div>
+</section>
+
+<section style="background: var(--surface); border-bottom: 1px solid var(--line)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 0 32px">
+<div style="flex: 1 1 200px; min-width: 0; padding: 28px 0; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 800; font-size: 48px; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">22</div>
+<div class="lbl">Months of work experience</div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; padding: 28px 0; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 800; font-size: 48px; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">4</div>
+<div class="lbl">Months as a front-end intern</div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; padding: 28px 0; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 800; font-size: 48px; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent)">3</div>
+<div class="lbl">Projects built</div>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; padding: 28px 0; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 800; font-size: 48px; line-height: 1; letter-spacing: -0.03em; color: var(--accent)">Top</div>
+<div class="lbl">Performer, international telesales</div>
+</div>
+</div>
+</section>
+
+<section id="about" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
+<div style="flex: 0 1 300px; width: 100%; max-width: 300px; position: relative">
+<img src="photo.jpg" alt="Portrait photo of Sajjad Hossain" style="display: block; width: 100%; height: 360px; box-sizing: border-box; object-fit: cover; object-position: 50% 20%; border-radius: 16px; border: 1.5px solid var(--ink); background: var(--photobg)">
+<div style="position: absolute; right: -12px; bottom: -14px; padding: 8px 14px; border-radius: 8px; background: var(--spot); color: #0E1530; font-family: var(--mono); font-size: 13px; font-weight: 500">Uttara, Dhaka, Bangladesh</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div class="eyebrow">About</div>
+<h2 class="h2">A little about me</h2>
+<p style="margin: 0; max-width: 62ch">I'm a front-end web developer from Uttara, Dhaka. I like building pages that are clear to read, quick to use and comfortable on any screen. I spent four months as a front-end developer intern at Creative Wisdom, working in HTML, CSS and JavaScript, and I'm studying Computer Science and Engineering at Northern University Bangladesh.</p>
+<p style="margin: 0; max-width: 62ch">Before web development I worked in data operations and in international telesales, where I was recognised as a top performer. That background shaped how I work: careful with details, and focused on the person using what I build.</p>
+<p style="margin: 0; font-family: var(--mono); font-size: 13px; letter-spacing: 0.04em; color: var(--muted)">Languages: Bangla (native) · English (professional working proficiency)</p>
+</div>
+</section>
+
+<section id="experience" style="background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 0 1 280px; display: flex; flex-direction: column; gap: 14px"><div class="eyebrow">Experience</div><h2 class="h2">Where I've worked</h2></div>
+<div style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; padding-left: 32px; border-left: 2px solid var(--line); display: flex; flex-direction: column; gap: 48px">
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<span class="ping" aria-hidden="true" style="position: absolute; left: -40px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 2px solid var(--surface); box-sizing: border-box"></span>
+<div style="flex: 0 1 220px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--mono); font-size: 13px; color: var(--accent); font-weight: 500">4 months</div>
+<div style="color: var(--ink); font-weight: 700">Creative Wisdom</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1.2; letter-spacing: -0.015em">Front-End Developer Intern</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Worked on front-end tasks in HTML, CSS and JavaScript.</li>
+<li>Supported the development and refinement of website interfaces and page layouts.</li>
+<li>Practiced responsive design and collaborated on improving the user-facing experience.</li>
+</ul>
+</div>
+</div>
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<span aria-hidden="true" style="position: absolute; left: -40px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 2px solid var(--accent); box-sizing: border-box"></span>
+<div style="flex: 0 1 220px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--mono); font-size: 13px; color: var(--accent); font-weight: 500">6 months</div>
+<div style="color: var(--ink); font-weight: 700">Intelligent Image Management Limited (IIML)</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1.2; letter-spacing: -0.015em">Data Operations / Data Entry</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Handled computer-based data processing with attention to accuracy, consistency and quality.</li>
+<li>Followed assigned workflow requirements.</li>
+</ul>
+</div>
+</div>
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<span aria-hidden="true" style="position: absolute; left: -40px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 2px solid var(--accent); box-sizing: border-box"></span>
+<div style="flex: 0 1 220px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--mono); font-size: 13px; color: var(--accent); font-weight: 500">1 year</div>
+<div style="color: var(--ink); font-weight: 700">NEXUS Telemarketing</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1.2; letter-spacing: -0.015em">Telesales Representative</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Spoke with prospective and existing customers in international telesales.</li>
+<li>Worked toward sales targets while keeping a strong focus on customer service.</li>
+<li>Recognised as a top performer for sales results.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div class="eyebrow">Projects</div>
+<h2 class="h2">Things I've built</h2>
+<p style="margin: 0; max-width: 56ch; color: var(--muted)">Selected academic and personal work. The sketches show each project's layout and can be swapped for screenshots.</p>
+</div>
+
+<div class="lift" style="background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div class="lbl" style="color: var(--accent); font-weight: 500">Academic project · HTML · CSS · JavaScript</div>
+<h3 style="margin: 0; font-family: var(--display); font-weight: 800; font-size: 34px; line-height: 1.1; letter-spacing: -0.025em">ScholarTrack</h3>
+<p style="margin: 0; max-width: 58ch">A scholarship eligibility manager for students. Enter a CGPA, completed credits and family income, and it checks every scholarship rule by rule, so you see exactly which rules you pass and which you miss.</p>
+<p style="margin: 0; max-width: 58ch">It also tracks each application from draft to awarded with a document checklist, warns when a deadline is close, and includes an admin dashboard, a passport and visa guide, a Bangla and English switch, and light and dark themes. It is a front-end prototype in plain JavaScript that saves its data in the browser.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 13px; color: var(--muted)">
+<span>Code: [ADD GITHUB LINK]</span>
+<span>Live: [ADD LIVE LINK]</span>
+</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div aria-hidden="true" style="border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface)">
+<div style="height: 34px; box-sizing: border-box; padding: 0 14px; display: flex; align-items: center; gap: 6px; background: var(--bg); border-bottom: 1px solid var(--line)">
+<span style="width: 9px; height: 9px; border-radius: 50%; background: var(--spot)"></span>
+<span style="width: 9px; height: 9px; border-radius: 50%; background: var(--line)"></span>
+<span style="width: 9px; height: 9px; border-radius: 50%; background: var(--line)"></span>
+</div>
+<div style="display: flex; flex-wrap: wrap">
+<div style="flex: 0 0 140px; box-sizing: border-box; padding: 14px 10px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 500; color: var(--muted)">
+<span style="padding: 8px 10px; border-radius: 6px; background: color-mix(in srgb, var(--accent) 16%, var(--surface)); color: var(--accent); font-weight: 600">Eligibility Checker</span>
+<span style="padding: 8px 10px">Scholarships</span>
+<span style="padding: 8px 10px">Applications</span>
+</div>
+<div style="flex: 1 1 160px; min-width: 0; box-sizing: border-box; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 52%; height: 14px; border-radius: 4px; background: var(--ink)"></span>
+<span style="height: 28px; border: 1px solid var(--line); border-radius: 6px; background: var(--chip)"></span>
+<span style="height: 28px; border: 1px solid var(--line); border-radius: 6px; background: var(--chip)"></span>
+<span style="width: 110px; height: 30px; border-radius: 6px; background: var(--accent)"></span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px">
+<span style="width: 64px; height: 20px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 30%, var(--surface))"></span>
+<span style="width: 48px; height: 20px; border-radius: 999px; background: var(--line)"></span>
+<span style="width: 56px; height: 20px; border-radius: 999px; background: var(--line)"></span>
+</div>
+</div>
+</div>
+</div>
+<div style="font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted)">Layout sketch</div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="lift" style="flex: 1 1 320px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<div aria-hidden="true" style="border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface)">
+<div style="height: 30px; box-sizing: border-box; padding: 0 12px; display: flex; align-items: center; gap: 6px; background: var(--bg); border-bottom: 1px solid var(--line)">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--spot)"></span>
+<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span>
+<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span>
+</div>
+<div style="box-sizing: border-box; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 28px; height: 10px; border-radius: 3px; background: var(--accent)"></span>
+<span style="flex: 1 1 0"></span>
+<span style="width: 28px; height: 6px; border-radius: 3px; background: var(--line)"></span>
+<span style="width: 28px; height: 6px; border-radius: 3px; background: var(--line)"></span>
+<span style="width: 28px; height: 6px; border-radius: 3px; background: var(--line)"></span>
+</div>
+<div style="height: 64px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 16%, var(--surface)); box-sizing: border-box; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 55%; height: 10px; border-radius: 3px; background: var(--ink)"></span>
+<span style="width: 35%; height: 6px; border-radius: 3px; background: var(--muted)"></span>
+</div>
+<div style="display: flex; gap: 8px">
+<span style="flex: 1 1 0; height: 44px; border: 1px solid var(--line); border-radius: 6px"></span>
+<span style="flex: 1 1 0; height: 44px; border: 1px solid var(--line); border-radius: 6px"></span>
+<span style="flex: 1 1 0; height: 44px; border: 1px solid var(--line); border-radius: 6px"></span>
+</div>
+</div>
+</div>
+<div style="font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted)">Layout sketch</div>
+<div class="lbl" style="color: var(--accent); font-weight: 500">Learning project · HTML · CSS · JavaScript</div>
+<h3 style="margin: 0; font-family: var(--display); font-weight: 800; font-size: 28px; line-height: 1.1; letter-spacing: -0.025em">University Website</h3>
+<p style="margin: 0">A responsive university landing page with a full-screen hero banner, course cards, campus photos that reveal a label on hover, a facilities section, student testimonials and a call to action. On phones the menu slides in from the side. Built with plain HTML, CSS and a little JavaScript.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 13px; color: var(--muted)">
+<span>Code: [ADD GITHUB LINK]</span>
+<span>Live: [ADD LIVE LINK]</span>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<div aria-hidden="true" style="border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface)">
+<div style="height: 34px; box-sizing: border-box; padding: 0 12px; display: flex; align-items: center; justify-content: space-between; background: var(--accent)">
+<span style="width: 34px; height: 10px; border-radius: 3px; background: var(--onaccent); opacity: 0.9"></span>
+<span style="display: flex; gap: 6px"><span style="width: 36px; height: 12px; border-radius: 3px; background: var(--onaccent); opacity: 0.55"></span><span style="width: 36px; height: 12px; border-radius: 3px; background: var(--onaccent); opacity: 0.55"></span></span>
+</div>
+<div style="box-sizing: border-box; padding: 14px; display: flex; flex-wrap: wrap; gap: 14px">
+<div style="flex: 1 1 100px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 90%; height: 8px; border-radius: 3px; background: var(--ink)"></span>
+<span style="width: 60%; height: 8px; border-radius: 3px; background: var(--ink)"></span>
+<span style="height: 64px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 16%, var(--surface))"></span>
+</div>
+<div style="flex: 1 1 110px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<span style="width: 60%; height: 10px; border-radius: 3px; background: var(--ink)"></span>
+<span style="display: flex; gap: 6px"><span style="flex: 1 1 0; height: 22px; border: 1px solid var(--line); border-radius: 5px"></span><span style="flex: 1 1 0; height: 22px; border: 1px solid var(--line); border-radius: 5px"></span></span>
+<span style="height: 22px; border: 1px solid var(--line); border-radius: 5px"></span>
+<span style="height: 22px; border: 1px solid var(--line); border-radius: 5px"></span>
+<span style="width: 70px; height: 24px; border-radius: 5px; background: var(--accent)"></span>
+</div>
+</div>
+</div>
+<div style="font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted)">Layout sketch</div>
+<div class="lbl" style="color: var(--accent); font-weight: 500">Practice project · HTML · CSS</div>
+<h3 style="margin: 0; font-family: var(--display); font-weight: 800; font-size: 28px; line-height: 1.1; letter-spacing: -0.025em">Facebook Login Page Clone</h3>
+<p style="margin: 0">A recreation of the Facebook log-in and sign-up page. It has a header with the login form, a sign-up form with name, email, password, birthday and gender fields, and a footer of links. The layout uses CSS floats and media queries, so it reflows for tablets and phones.</p>
+<div style="display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 13px; color: var(--muted)">
+<span>A practice clone, not affiliated with Facebook.</span>
+<span>Code: [ADD GITHUB LINK]</span>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-family: var(--mono); font-size: 13px; color: var(--muted)">More academic and personal projects are available on request.</p>
+</section>
+
+<section id="skills" style="background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 0 1 280px; display: flex; flex-direction: column; gap: 14px"><div class="eyebrow">Skills</div><h2 class="h2">Tools I work with</h2></div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-wrap: wrap; gap: 24px">
+<div class="lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; padding: 24px; border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<div class="lbl">Core</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; padding: 24px; border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<div class="lbl">Front end</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip">Responsive Web Design</span><span class="chip">Bootstrap 5</span><span class="chip">Tailwind CSS</span>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; padding: 24px; border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<div class="lbl">Tools</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Visual Studio Code</span><span class="chip">Figma</span>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 280px; min-width: 0; box-sizing: border-box; padding: 24px; border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; gap: 14px">
+<div class="lbl">Also</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip">Computer Data Entry</span><span class="chip">Data Handling</span><span class="chip">Customer Communication</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="education" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 0 1 280px; display: flex; flex-direction: column; gap: 14px"><div class="eyebrow">Education</div><h2 class="h2">Learning and credentials</h2></div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div class="lbl">Education</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.25">B.Sc. in Computer Science and Engineering</div>
+<div style="color: var(--muted)">Northern University Bangladesh, Dhaka</div>
+<div style="font-family: var(--mono); font-size: 13px; color: var(--accent); font-weight: 500">2022 – present</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.25">Higher Secondary Certificate (HSC)</div>
+<div style="color: var(--muted)">Nawab Habibullah Model School &amp; College, Dhaka</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.25">Secondary School Certificate (SSC)</div>
+<div style="color: var(--muted)">Nawab Habibullah Model School &amp; College, Dhaka</div>
+</div>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div class="lbl">Achievement</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--display); font-weight: 700; font-size: 20px; line-height: 1.25">Top Performer</div>
+<div style="color: var(--muted)">International telesales work</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: var(--bandbg); color: var(--bandink)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(44px, 7vw, 88px); line-height: 0.98; letter-spacing: -0.04em; text-wrap: balance">Let's build something<span style="color: var(--spot)">.</span></h2>
+<p style="margin: 0; max-width: 46ch; font-size: 19px; color: var(--bandmuted)">I'm interested in front-end work and collaborative software projects. Send me a message and I'll reply.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--banddim)">Email</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px">
+<a href="mailto:sajjadhossain022002@gmail.com" style="color: var(--bandlink); font-size: 20px; font-weight: 500; overflow-wrap: anywhere">sajjadhossain022002@gmail.com</a>
+<button type="button" id="copyBtn" style="min-height: 44px; padding: 0 18px; box-sizing: border-box; border-radius: 10px; border: 1.5px solid var(--banddim); background: transparent; color: var(--bandink); font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Copy email</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--banddim)">LinkedIn</div>
+<a href="https://www.linkedin.com/in/md-sajjad-hossain-06419b426" style="color: var(--bandlink); font-size: 20px; font-weight: 500; overflow-wrap: anywhere">linkedin.com/in/md-sajjad-hossain-06419b426</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--banddim)">GitHub</div>
+<a href="https://github.com/Sajjad-Hossain-2026" style="color: var(--bandlink); font-size: 20px; font-weight: 500; overflow-wrap: anywhere">github.com/Sajjad-Hossain-2026</a>
+</div>
+</div>
+</div>
+<div style="padding-top: 24px; border-top: 1px solid var(--bandline); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; font-family: var(--mono); font-size: 13px; color: var(--banddim)">
+<span>© 2026 MD Sajjad Hossain · Uttara, Dhaka, Bangladesh</span>
+<nav style="display: flex; flex-wrap: wrap; gap: 0 20px">
+<a href="#about" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--bandlink)">About</a>
+<a href="#experience" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--bandlink)">Experience</a>
+<a href="#projects" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--bandlink)">Projects</a>
+<a href="#top" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--bandlink)">Back to top ↑</a>
+</nav>
+</div>
+</div>
+</section>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
