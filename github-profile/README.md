@@ -27,11 +27,11 @@ Northern University Bangladesh, Dhaka
 
 ## 🚀 Projects
 
-| Project | What it does |
-| --- | --- |
-| **ScholarTrack** | A scholarship eligibility manager that checks every rule step by step, tracks applications with a document checklist, warns about close deadlines, and includes an admin dashboard, passport/visa guide, Bangla–English switch and light/dark themes. |
-| **University Website** | A responsive university website layout built with HTML and CSS. |
-| **Facebook Login Page Clone** | A carefully styled recreation of a login page interface. |
+| Project | What it does | Links |
+| --- | --- | --- |
+| **ScholarTrack** | A scholarship eligibility manager that checks every rule step by step, tracks applications with a document checklist, warns about close deadlines, and includes an admin dashboard, passport/visa guide, Bangla–English switch and light/dark themes. | [Live](https://sajjad-hossain-2026.github.io/ScholarTrack/) · [Code](https://github.com/Sajjad-Hossain-2026/ScholarTrack) |
+| **University Website** | A responsive university website layout built with HTML and CSS. | [Live](https://sajjad-hossain-2026.github.io/Project-1/) · [Code](https://github.com/Sajjad-Hossain-2026/Project-1) |
+| **Facebook Login Page Clone** | A carefully styled recreation of a login page interface. | [Code](https://github.com/Sajjad-Hossain-2026/Facebook-Project) |
 
 ## 🧠 Know About Me
 

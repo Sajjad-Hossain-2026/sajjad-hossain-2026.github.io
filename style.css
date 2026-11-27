@@ -37,4 +37,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--spot);outline-offse
 .lift:hover{transform:translateY(-4px);box-shadow:0 14px 30px color-mix(in srgb,var(--ink) 12%,transparent)}
 .chip{transition:border-color .15s ease}
 .chip:hover{border-color:var(--accent)}
+.social{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;box-sizing:border-box;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;transition:transform .15s ease,border-color .15s ease,color .15s ease}
+.social:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+.social svg{width:20px;height:20px;fill:currentColor}
+.social-band{border-color:var(--bandline);background:transparent;color:var(--bandink)}
+.social-band:hover{border-color:var(--spot);color:var(--spot)}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.track{width:auto;flex-wrap:wrap}}
