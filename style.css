@@ -42,4 +42,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--spot);outline-offse
 .social svg{width:20px;height:20px;fill:currentColor}
 .social-band{border-color:var(--bandline);background:transparent;color:var(--bandink)}
 .social-band:hover{border-color:var(--spot);color:var(--spot)}
+.social-gmail{background:#EA4335;border-color:#EA4335;color:#fff}
+.social-github{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.social-linkedin{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.social-gmail:hover{background:#D93A2E;border-color:#D93A2E;color:#fff}
+.social-github:hover{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.social-linkedin:hover{background:#095999;border-color:#095999;color:#fff}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}.track{width:auto;flex-wrap:wrap}}
