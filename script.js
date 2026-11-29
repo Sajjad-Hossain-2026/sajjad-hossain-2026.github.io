@@ -1,4 +1,4 @@
-// Sajjad Hossain portfolio - theme, palette, clock, playground and copy button
+// Sajjad Hossain portfolio - theme, palette, clock, playground, mobile menu and copy button
 const EMAIL = 'sajjadhossain022002@gmail.com';
 const PAL = {
 midnight: {
@@ -42,7 +42,7 @@ function applyTheme() {
     g1: 'g1', g2: 'g2', glow2c: 'glow2c'
   };
   Object.keys(map).forEach(function (k) { root.style.setProperty('--' + map[k], v[k]); });
-  document.getElementById('themeBtn').textContent = dark ? 'Light mode' : 'Dark mode';
+  document.querySelectorAll('.themeBtn').forEach(function (b) { b.textContent = dark ? 'Light mode' : 'Dark mode'; });
   document.querySelectorAll('.swb').forEach(function (b) {
     b.classList.toggle('on', b.dataset.palette === palette);
   });
@@ -55,14 +55,24 @@ try {
   if (saved && PAL[saved.palette]) palette = saved.palette;
 } catch (e) {}
 
-document.getElementById('themeBtn').addEventListener('click', function () {
-  theme = theme === 'dark' ? 'light' : 'dark';
-  applyTheme();
+document.querySelectorAll('.themeBtn').forEach(function (b) {
+  b.addEventListener('click', function () { theme = theme === 'dark' ? 'light' : 'dark'; applyTheme(); });
 });
 document.querySelectorAll('.swb').forEach(function (b) {
   b.addEventListener('click', function () { palette = b.dataset.palette; applyTheme(); });
 });
 applyTheme();
+
+// Mobile menu: close after choosing a link or tapping outside
+const mnav = document.querySelector('.mnav');
+if (mnav) {
+  mnav.querySelectorAll('[data-close]').forEach(function (a) {
+    a.addEventListener('click', function () { mnav.removeAttribute('open'); });
+  });
+  document.addEventListener('click', function (e) {
+    if (!mnav.contains(e.target)) mnav.removeAttribute('open');
+  });
+}
 
 // Responsive playground
 const widths = { phone: '300px', tablet: '520px', desktop: '100%' };
@@ -90,10 +100,3 @@ function tick() {
 tick();
 setInterval(tick, 30000);
 
-// Copy email
-const copyBtn = document.getElementById('copyBtn');
-copyBtn.addEventListener('click', function () {
-  function ok() { copyBtn.textContent = 'Copied'; }
-  function no() { copyBtn.textContent = 'Copy unavailable, select the email'; }
-  try { navigator.clipboard.writeText(EMAIL).then(ok, no); } catch (e) { no(); }
-});
