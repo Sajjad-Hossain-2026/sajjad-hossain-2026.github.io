@@ -14,7 +14,7 @@
 <meta name="twitter:title" content="Sajjad Hossain | Front-end Developer">
 <meta name="twitter:description" content="Front-end developer from Uttara, Dhaka. I build clean, responsive interfaces in HTML, CSS and JavaScript.">
 <meta name="twitter:image" content="https://sajjad-hossain-2026.github.io/photo.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -88,43 +88,30 @@
 </div>
 
 <div class="rise d2" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
-<div class="lbl">Responsive playground · <span id="frameLabel">full width</span></div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px">
-<button type="button" class="seg" data-device="phone">Phone</button>
-<button type="button" class="seg" data-device="tablet">Tablet</button>
-<button type="button" class="seg" data-device="desktop">Desktop</button>
+<div class="lbl" style="text-align: center">Local time</div>
+<div class="hero-clock">
+<div class="wc" id="wc">
+<div class="wc-dial">
+<div class="wc-glass"></div>
+<svg class="wc-svg" viewBox="-160 -160 320 320" role="img" aria-label="Live analog watch showing the current time in Dhaka">
+<circle r="154" class="wc-bez"/>
+<circle r="140" class="wc-face"/>
+<g id="wcTk"><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(6)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(12)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(18)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(24)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(36)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(42)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(48)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(54)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(66)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(72)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(78)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(84)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(96)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(102)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(108)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(114)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(126)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(132)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(138)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(144)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(156)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(162)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(168)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(174)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(186)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(192)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(198)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(204)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(216)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(222)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(228)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(234)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(246)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(252)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(258)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(264)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(276)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(282)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(288)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(294)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(306)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(312)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(318)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(324)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(336)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(342)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(348)"/><line class="wc-tm" x1="0" x2="0" y1="-131" y2="-126" transform="rotate(354)"/><line class="wc-t3" x1="0" x2="0" y1="-131" y2="-113" transform="rotate(0)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(30)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(60)"/><line class="wc-t3" x1="0" x2="0" y1="-131" y2="-113" transform="rotate(90)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(120)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(150)"/><line class="wc-t3" x1="0" x2="0" y1="-131" y2="-113" transform="rotate(180)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(210)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(240)"/><line class="wc-t3" x1="0" x2="0" y1="-131" y2="-113" transform="rotate(270)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(300)"/><line class="wc-t2" x1="0" x2="0" y1="-131" y2="-120" transform="rotate(330)"/></g>
+<text class="wc-brand" x="0" y="-62">DHAKA</text>
+<g transform="translate(-64 16)"><circle r="25" class="wc-sub"/><g id="wcT1"><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(0)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(30)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(60)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(90)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(120)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(150)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(180)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(210)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(240)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(270)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(300)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(330)"/></g><line id="wcH24" class="wc-sh" x1="0" y1="4" x2="0" y2="-19"/><circle r="2.4" class="wc-hubs"/><text class="wc-sl" x="0" y="38">24H</text></g>
+<g transform="translate(64 16)"><circle r="25" class="wc-sub"/><g id="wcT2"><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(0)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(30)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(60)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(90)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(120)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(150)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(180)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(210)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(240)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-19" transform="rotate(270)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(300)"/><line class="wc-st" x1="0" x2="0" y1="-23" y2="-21" transform="rotate(330)"/></g><line id="wcMs" class="wc-sh" x1="0" y1="4" x2="0" y2="-19"/><circle r="2.4" class="wc-hubs"/><text class="wc-sl" x="0" y="38">1/10S</text></g>
+<g class="wc-hands">
+<line id="wcH" class="wc-h" x1="0" y1="10" x2="0" y2="-64"/>
+<line id="wcM" class="wc-m" x1="0" y1="12" x2="0" y2="-100"/>
+<line id="wcS" class="wc-s" x1="0" y1="22" x2="0" y2="-116"/>
+</g>
+<circle r="8" class="wc-cap"/><circle r="3" class="wc-capd"/>
+</svg>
+</div>
+<div class="wc-time"><span id="wcTime">0:00</span><span id="wcAp" class="wc-ap">AM</span></div>
+<div class="wc-date"><span id="wcDate">WEDNESDAY, DEC</span><b id="wcDay">23</b></div>
 </div>
 </div>
-<div style="background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-sizing: border-box; display: flex; justify-content: center; min-height: 360px; box-shadow: var(--shadow)">
-<div id="frame" aria-hidden="true" style="width: 100%; max-width: 100%; transition: width .35s ease; border: 1.5px solid var(--ink); border-radius: 12px; overflow: hidden; background: var(--bg); align-self: flex-start">
-<div style="height: 28px; box-sizing: border-box; padding: 0 12px; display: flex; align-items: center; gap: 6px; background: var(--surface); border-bottom: 1px solid var(--line)">
-<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--spot)"></span>
-<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span>
-<span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span>
-</div>
-<div style="box-sizing: border-box; padding: 14px; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px">
-<span style="width: 26px; height: 26px; border-radius: 6px; background: var(--accent)"></span>
-<span style="flex: 1 1 0; min-width: 0"></span>
-<span style="width: 26px; height: 6px; border-radius: 3px; background: var(--line)"></span>
-<span style="width: 26px; height: 6px; border-radius: 3px; background: var(--line)"></span>
-<span style="width: 26px; height: 6px; border-radius: 3px; background: var(--line)"></span>
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 8px; background: color-mix(in srgb, var(--accent) 14%, var(--surface))">
-<span style="width: 70%; height: 14px; border-radius: 4px; background: var(--ink)"></span>
-<span style="width: 45%; height: 8px; border-radius: 4px; background: var(--muted)"></span>
-<span style="width: 84px; height: 22px; border-radius: 5px; background: var(--accent)"></span>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px">
-<span style="flex: 1 1 130px; min-width: 0; height: 58px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface)"></span>
-<span style="flex: 1 1 130px; min-width: 0; height: 58px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface)"></span>
-<span style="flex: 1 1 130px; min-width: 0; height: 58px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface)"></span>
-</div>
-</div>
-</div>
-</div>
-<p style="margin: 0; font-size: 14px; color: var(--muted)">Switch the width and the layout reflows, the same way I build real pages.</p>
 </div>
 </section>
 
@@ -311,6 +298,7 @@
 <button type="button" class="gc-btn" id="gc-send">Open in Gmail →</button>
 <p class="gc-note">Nothing is stored or sent from this page. The button opens a Gmail draft with your message.</p>
 </div>
+<i class="gx tl" aria-hidden="true"></i><i class="gx br" aria-hidden="true"></i><i class="gxr" aria-hidden="true"></i><i class="gxr" aria-hidden="true"></i><i class="gxr" aria-hidden="true"></i>
 <div class="gf-lens" aria-hidden="true"></div>
 <div class="gf-ok" role="status" aria-live="polite">
 <div class="lp-k">Message</div>
